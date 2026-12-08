@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Xiaolong Qian, Ph.D. student with LensMind Lab at Zhejiang University. Research in physically consistent image restoration and generation, and generative model post-training.">
+  <meta name="description" content="Xiaolong Qian, Ph.D. student at Zhejiang University's LensMind Lab. Research in physically consistent visual restoration and generation, physics-guided data synthesis, and RL post-training for flow-matching models.">
   <title>Xiaolong Qian</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="visitor-counter.js"></script>
@@ -14,10 +14,10 @@
     <header class="intro" id="about">
       <div class="bio-text">
         <h1>Xiaolong Qian <span class="name-zh" lang="zh-CN">钱晓龙</span></h1>
-        <p class="bio-lead">I am a fourth-year Ph.D. student in Optical Engineering at Zhejiang University’s <a href="https://person.zju.edu.cn/wangkaiwei/573795.html">LensMind Lab</a>, advised by <a href="https://wangkaiwei.org/">Prof. Kaiwei Wang</a>.</p>
-        <p class="bio-research">I work on <strong>physically consistent image restoration and generation</strong>, using image formation priors to guide learned models. My current focus is <strong>post-training flow-matching models</strong> for image enhancement.</p>
-        <p class="bio-availability">I expect to graduate in June 2028 and am currently looking for <strong>internship opportunities</strong>, so feel free to <a href="mailto:xiaolongqian@zju.edu.cn">email me</a> about openings or research collaborations.</p>
-        <nav aria-label="Contact and profiles"><ul class="link-list bio-links"><li><a href="mailto:xiaolongqian@zju.edu.cn">xiaolongqian@zju.edu.cn</a></li><li><a href="https://scholar.google.com/citations?user=EykRDCgAAAAJ&amp;hl=zh-CN">Google Scholar</a></li><li><a href="https://github.com/XiaolongQian">GitHub</a></li></ul></nav>
+        <p class="bio-lead">I am a fourth-year Ph.D. student in Optical Engineering at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> (<a href="https://person.zju.edu.cn/wangkaiwei/573795.html">LensMind Lab</a>), advised by <a href="https://wangkaiwei.org/">Prof. Kaiwei Wang</a>. I received my B.S. from <a href="https://english.hust.edu.cn/">Huazhong University of Science and Technology (HUST)</a> in 2023.</p>
+        <p class="bio-research">My research aims to make <strong>computational aberration correction</strong> scalable, data-efficient, and fast for real-world cameras by bridging optical imaging priors with modern <strong>generative models</strong>. From <strong>physics-guided data synthesis</strong> and blind priors to few-shot unpaired adaptation and <strong>RL post-training for flow-matching models</strong>, I build generalizable methods for <strong>physically consistent visual restoration and generation</strong>.</p>
+        <p class="bio-availability">Graduating in June 2028, I am seeking <strong>research internships</strong> in visual generation, post-training, or computational photography—feel free to reach out for openings or collaborations.</p>
+        <nav aria-label="Contact and profiles"><ul class="link-list bio-links"><li><a href="mailto:xiaolongqian@zju.edu.cn">xiaolongqian@zju.edu.cn</a></li><li><a href="https://scholar.google.com/citations?user=EykRDCgAAAAJ">Google Scholar</a></li><li><a href="https://github.com/XiaolongQian">GitHub</a></li></ul></nav>
       </div>
       <div class="bio-photo">
         <img src="assets/images/xiaolong-qian-cvpr-poster.webp" width="800" height="720" alt="Xiaolong Qian beside his DeVeiler poster at CVPR 2026">
@@ -29,28 +29,28 @@
         <p class="section-note">* Equal contribution</p>
       </header>
       <div class="paper-list">
-      <article class="paper" id="lensbridge">
-      <a class="paper-media" href="assets/images/lensbridge-frequency-insight.webp">
-        <img src="assets/images/lensbridge-frequency-insight.webp" width="1053" height="824" alt="LensBridge Figure 1(b) comparing the frequency-domain signatures of lens aberration and veiling glare">
+      <article class="paper" id="deveiler">
+      <a class="paper-media" href="assets/images/deveiler-leisun.webp">
+        <img src="assets/images/deveiler-leisun.webp" width="1184" height="762" alt="DeVeiler optical schematic showing light scattering, aberrations, and veiling glare on the imaging plane">
       </a>
       <div class="paper-body">
-        <h3 class="paper-title"><a href="https://arxiv.org/abs/2610.00318">LensBridge: Frequency-Guided Compound Degradation Adaptation for Lens Aberration Correction and Veiling Glare Removal</a></h3>
-        <p class="paper-authors"><strong>Xiaolong Qian</strong>, Zhonghua Yi, Qi Jiang, Kailun Yang, Shuhang Xie, Shaohua Gao, Kaiwei Wang</p>
-        <p class="paper-meta"><strong>Preprint 2026</strong></p>
-        <p class="paper-desc">Uses frequency-guided adaptation and a few unpaired images to correct lens aberrations and veiling glare in a new optical system.</p>
-        <nav aria-label="LensBridge: Frequency-Guided Compound Degradation Adaptation for Lens Aberration Correction and Veiling Glare Removal resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2610.00318">Paper</a></li><li><a href="https://xiaolongqian.github.io/lensbridge-page/">Project</a></li></ul></nav>
+        <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.17353">Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal</a></h3>
+        <p class="paper-authors"><strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Qi Jiang<sup aria-label="equal contribution">*</sup>, Lei Sun, Zongxi Yu, Kailun Yang, Peixuan Wu, Jiacheng Zhou, Yao Gao, Yaoguang Ma, Ming-Hsuan Yang, Kaiwei Wang</p>
+        <p class="paper-meta"><strong>CVPR 2026 · <span class="highlight">Highlight</span></strong></p>
+        <p class="paper-desc">Jointly estimates latent transmission and glare maps to guide both diffusion-based compound degradation synthesis and reversible, diffusion-free restoration.</p>
+        <nav aria-label="Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2511.17353">Paper</a></li><li><a href="https://xiaolongqian.github.io/DeVeiler-page/">Project</a></li><li><a href="https://github.com/XiaolongQian/DeVeiler">Code</a></li></ul></nav>
       </div>
     </article>
-      <article class="paper" id="monocentric-rgbd">
-      <a class="paper-media" href="assets/images/large-fov-rgbd-kailun.jpg">
-        <img src="assets/images/large-fov-rgbd-kailun.jpg" width="677" height="175" alt="Large-FOV RGBD results showing depth-dependent PSFs, reconstructed RGB and depth, and 3D scene views" loading="lazy">
+      <article class="paper" id="unicac">
+      <a class="paper-media" href="assets/images/unicac.webp">
+        <img src="assets/images/unicac.webp" width="1500" height="877" alt="UniCAC benchmark figure comparing aberration metrics and restoration outcomes for different lenses" loading="lazy">
       </a>
       <div class="paper-body">
-        <h3 class="paper-title"><a href="https://doi.org/10.1364/oe.592387">Large-FOV RGBD Imaging via Structured PSF Coding in a Bio-inspired Monocentric System</a></h3>
-        <p class="paper-authors">Zongxi Yu<sup aria-label="equal contribution">*</sup>, <strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Shaohua Gao, Qi Jiang, Yao Gao, Kailun Yang, Kaiwei Wang</p>
-        <p class="paper-meta"><strong>Optics Express 2026</strong></p>
-        <p class="paper-desc">Uses depth-dependent blur from a bio-inspired monocentric lens to recover an all-in-focus image and metric depth from a single shot.</p>
-        <nav aria-label="Large-FOV RGBD Imaging via Structured PSF Coding in a Bio-inspired Monocentric System resources"><ul class="link-list paper-links"><li><a href="https://doi.org/10.1364/oe.592387">Paper</a></li><li><a href="https://arxiv.org/abs/2510.25314">arXiv</a></li></ul></nav>
+        <h3 class="paper-title"><a href="https://arxiv.org/abs/2603.12083">Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis</a></h3>
+        <p class="paper-authors"><strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Qi Jiang<sup aria-label="equal contribution">*</sup>, Yao Gao, Lei Sun, Zhonghua Yi, Kailun Yang, Luc Van Gool, Kaiwei Wang</p>
+        <p class="paper-meta"><strong>CVPR 2026</strong></p>
+        <p class="paper-desc">Introduces a physically grounded lens library, interpretable degradation metrics, and a 24-method cross-camera benchmark (co-organized as the NTIRE 2026 Blind CAC Challenge).</p>
+        <nav aria-label="Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2603.12083">Paper</a></li><li><a href="https://github.com/XiaolongQian/UniCAC">Code</a></li><li><a href="https://huggingface.co/datasets/Residual/UniCAC">Dataset</a></li><li><a href="https://www.codabench.org/competitions/12818/">Challenge</a></li></ul></nav>
       </div>
     </article>
       <article class="paper" id="foundcac">
@@ -65,28 +65,28 @@
         <nav aria-label="Towards Blind Lens Aberration Correction via Large LensLib Pre-training and Discrete Degradation Priors resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2511.17126">Paper</a></li><li><a href="https://github.com/zju-jiangqi/FoundCAC">Code</a></li></ul></nav>
       </div>
     </article>
-      <article class="paper" id="deveiler">
-      <a class="paper-media" href="assets/images/deveiler-leisun.webp">
-        <img src="assets/images/deveiler-leisun.webp" width="1184" height="762" alt="DeVeiler optical schematic showing light scattering, aberrations, and veiling glare on the imaging plane" loading="lazy">
+      <article class="paper" id="lensbridge">
+      <a class="paper-media" href="assets/images/lensbridge-frequency-insight.webp">
+        <img src="assets/images/lensbridge-frequency-insight.webp" width="1053" height="824" alt="LensBridge Figure 1(b) comparing the frequency-domain signatures of lens aberration and veiling glare" loading="lazy">
       </a>
       <div class="paper-body">
-        <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.17353">Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal</a></h3>
-        <p class="paper-authors"><strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Qi Jiang<sup aria-label="equal contribution">*</sup>, Lei Sun, Zongxi Yu, Kailun Yang, Peixuan Wu, Jiacheng Zhou, Yao Gao, Yaoguang Ma, Ming-Hsuan Yang, Kaiwei Wang</p>
-        <p class="paper-meta"><strong>CVPR 2026 · <span class="highlight">Highlight</span></strong></p>
-        <p class="paper-desc">Learns latent transmission and glare maps to model and remove veiling glare in compact optical systems.</p>
-        <nav aria-label="Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2511.17353">Paper</a></li><li><a href="https://xiaolongqian.github.io/DeVeiler-page/">Project</a></li><li><a href="https://github.com/XiaolongQian/DeVeiler">Code</a></li></ul></nav>
+        <h3 class="paper-title"><a href="https://arxiv.org/abs/2610.00318">LensBridge: Frequency-Guided Compound Degradation Adaptation for Lens Aberration Correction and Veiling Glare Removal</a></h3>
+        <p class="paper-authors"><strong>Xiaolong Qian</strong>, Zhonghua Yi, Qi Jiang, Kailun Yang, Shuhang Xie, Shaohua Gao, Kaiwei Wang</p>
+        <p class="paper-meta"><strong>Preprint 2026</strong></p>
+        <p class="paper-desc">Adapts a reusable one-step diffusion backbone to unseen optical systems via frequency-guided transfer and decoupled LoRA branches from as few as five unpaired images.</p>
+        <nav aria-label="LensBridge: Frequency-Guided Compound Degradation Adaptation for Lens Aberration Correction and Veiling Glare Removal resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2610.00318">Paper</a></li><li><a href="https://xiaolongqian.github.io/lensbridge-page/">Project</a></li></ul></nav>
       </div>
     </article>
-      <article class="paper" id="unicac">
-      <a class="paper-media" href="assets/images/unicac.webp">
-        <img src="assets/images/unicac.webp" width="1500" height="877" alt="UniCAC benchmark figure comparing aberration metrics and restoration outcomes for different lenses" loading="lazy">
+      <article class="paper" id="monocentric-rgbd">
+      <a class="paper-media" href="assets/images/large-fov-rgbd-kailun.jpg">
+        <img src="assets/images/large-fov-rgbd-kailun.jpg" width="677" height="175" alt="Large-FOV RGBD results showing depth-dependent PSFs, reconstructed RGB and depth, and 3D scene views" loading="lazy">
       </a>
       <div class="paper-body">
-        <h3 class="paper-title"><a href="https://arxiv.org/abs/2603.12083">Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis</a></h3>
-        <p class="paper-authors"><strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Qi Jiang<sup aria-label="equal contribution">*</sup>, Yao Gao, Lei Sun, Zhonghua Yi, Kailun Yang, Luc Van Gool, Kaiwei Wang</p>
-        <p class="paper-meta"><strong>CVPR 2026</strong></p>
-        <p class="paper-desc">Introduces a lens library and benchmark for measuring how aberration correction methods generalize across photographic cameras.</p>
-        <nav aria-label="Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis resources"><ul class="link-list paper-links"><li><a href="https://arxiv.org/abs/2603.12083">Paper</a></li><li><a href="https://github.com/XiaolongQian/UniCAC">Code</a></li><li><a href="https://huggingface.co/datasets/Residual/UniCAC">Dataset</a></li></ul></nav>
+        <h3 class="paper-title"><a href="https://doi.org/10.1364/oe.592387">Large-FOV RGBD Imaging via Structured PSF Coding in a Bio-inspired Monocentric System</a></h3>
+        <p class="paper-authors">Zongxi Yu<sup aria-label="equal contribution">*</sup>, <strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Shaohua Gao, Qi Jiang, Yao Gao, Kailun Yang, Kaiwei Wang</p>
+        <p class="paper-meta"><strong>Optics Express 2026</strong></p>
+        <p class="paper-desc">Exploits depth-dependent blur from a bio-inspired monocentric lens to recover an all-in-focus image and metric depth from a single shot.</p>
+        <nav aria-label="Large-FOV RGBD Imaging via Structured PSF Coding in a Bio-inspired Monocentric System resources"><ul class="link-list paper-links"><li><a href="https://doi.org/10.1364/oe.592387">Paper</a></li><li><a href="https://arxiv.org/abs/2510.25314">arXiv</a></li></ul></nav>
       </div>
     </article>
       <article class="paper" id="uwgs-slam">
@@ -109,7 +109,7 @@
         <h3 class="paper-title"><a href="https://doi.org/10.1109/TCI.2025.3544019">Towards Single-Lens Controllable Depth-of-Field Imaging via Depth-Aware Point Spread Functions</a></h3>
         <p class="paper-authors"><strong>Xiaolong Qian<sup aria-label="equal contribution">*</sup></strong>, Qi Jiang<sup aria-label="equal contribution">*</sup>, Yao Gao, Shaohua Gao, Zhonghua Yi, Lei Sun, Kai Wei, Haifeng Li, Kailun Yang, Kaiwei Wang, Jian Bai</p>
         <p class="paper-meta"><strong>IEEE Transactions on Computational Imaging 2025</strong></p>
-        <p class="paper-desc">Uses depth-aware point spread functions to restore an all-in-focus image and control depth of field after capture.</p>
+        <p class="paper-desc">Combines depth-guided restoration with a compact neural lens field for all-in-focus recovery and post-capture controllable depth-of-field rendering.</p>
         <nav aria-label="Towards Single-Lens Controllable Depth-of-Field Imaging via Depth-Aware Point Spread Functions resources"><ul class="link-list paper-links"><li><a href="https://doi.org/10.1109/TCI.2025.3544019">Paper</a></li><li><a href="https://github.com/XiaolongQian/DCDI">Code</a></li><li><a href="https://huggingface.co/datasets/Residual/DCDI">Dataset</a></li></ul></nav>
       </div>
     </article>
@@ -123,9 +123,9 @@
           <div>
             <h3>DJI</h3>
             <p class="record-role">Imaging Algorithm Intern</p>
-            <p class="record-summary">Developed a unified Bayer RAW-to-linear RGB model for Hasselblad cameras, using optical priors for joint denoising, demosaicing, and deblurring.</p>
+            <p class="record-summary">Developed a unified Bayer RAW-to-linear RGB restoration model for Hasselblad zoom lenses, leveraging optical priors for joint demosaicing, denoising, and deblurring across apertures.</p>
           </div>
-          <p class="record-date">2025 (May–Aug)</p>
+          <p class="record-date">May 2025 – Aug 2025</p>
         </li></ul>
     </section>
     <section class="small-section" aria-labelledby="education">
@@ -157,6 +157,7 @@
         <span class="visit-counter" id="vercount_container_site_pv"><span id="vercount_value_site_pv"></span> views</span>
         <span class="visit-counter" id="vercount_container_site_uv"><span id="vercount_value_site_uv"></span> visitors</span>
       </p>
+      <p class="site-updated">Last updated: <time datetime="2026-12-08">December 8, 2026</time></p>
     </footer>
   </main>
 </body>

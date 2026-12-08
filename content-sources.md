@@ -1,14 +1,14 @@
 # 内容与图片来源
 
-主页按确认的顺序展示论文。LensBridge 以预印本置顶，后续条目以正式会刊时间为参考。arXiv 首版、在线出版和会刊日期在下表保留，便于核对。
+主页将 2026 年的会议论文列在前面，随后是 LensBridge 预印本和期刊论文。arXiv 首版、在线出版和会刊日期在下表保留，便于核对。
 
 | 条目 | 首次公开依据 | 图片 |
 | --- | --- | --- |
+| DeVeiler | 2025-11-21，[arXiv 首版](https://arxiv.org/abs/2511.17353)。CVPR 2026 Highlight 标记见作者项目页。 | [Lei Sun 主页的光学示意图](https://ahupujr.github.io/images/deveil.png)，展示杂散光与像面退化。 |
+| UniCAC | 2026-03-12，[arXiv 首版](https://arxiv.org/abs/2603.12083)。CVPR 2026 会刊标记与简历和 Lei Sun 主页相符。挑战入口来自 [NTIRE 2026 官方页面](https://cvlai.net/ntire/2026/index.html)。 | [Lei Sun 主页仓库的 CACBench 图](https://github.com/AHupuJR/AHupuJR.github.io/blob/main/images/cacbench.png) |
+| FoundCAC | 2025-11-21，[arXiv 首版](https://arxiv.org/abs/2511.17126)。正式标题与 ICCP 2026 以作者代码仓库为准。 | [FoundCAC 项目仓库的 RealLens-Snap 对比图](https://github.com/zju-jiangqi/FoundCAC/blob/main/assets/fig4-reallens-snap.webp)，按用户参考裁取前 3 行，保留各方法列。 |
 | LensBridge | 2026-09-29，[arXiv 首版](https://arxiv.org/abs/2610.00318) | [项目页 Fig. 1(b) 原图](https://xiaolongqian.github.io/lensbridge-page/assets/figures/frequency-insight.webp)，展示像差与幕状眩光的频域差异。 |
 | 同心球 RGBD | 2025-10-29，[arXiv 首版](https://arxiv.org/abs/2510.25314)。*Optics Express* 2026-09-28 在线出版。完整作者来自 Crossref，共同一作标记沿用简历。 [Crossref](https://api.crossref.org/works/10.1364/oe.592387) | [Kailun Yang 主页仓库的 RGBD 原图](https://github.com/elnino9ykl/elnino9ykl.github.io/blob/main/images/bmi_zongxi_xiaolong.jpg)，展示 PSF、RGB、深度及三维重建。 |
-| FoundCAC | 2025-11-21，[arXiv 首版](https://arxiv.org/abs/2511.17126)。正式标题与 ICCP 2026 以作者代码仓库为准。 | [FoundCAC 项目仓库的 RealLens-Snap 对比图](https://github.com/zju-jiangqi/FoundCAC/blob/main/assets/fig4-reallens-snap.webp)，按用户参考裁取前 3 行，保留各方法列。 |
-| DeVeiler | 2025-11-21，[arXiv 首版](https://arxiv.org/abs/2511.17353)。CVPR 2026 Highlight 标记见作者项目页。 | [Lei Sun 主页的光学示意图](https://ahupujr.github.io/images/deveil.png)，展示杂散光与像面退化。 |
-| UniCAC | 2026-03-12，[arXiv 首版](https://arxiv.org/abs/2603.12083)。CVPR 2026 会刊标记与简历和 Lei Sun 主页相符。 | [Lei Sun 主页仓库的 CACBench 图](https://github.com/AHupuJR/AHupuJR.github.io/blob/main/images/cacbench.png) |
 | UWGS-SLAM | 2026-03-28，采用 OpenAlex 的公开日期，与 Crossref 登记日一致。卷期为 2026 年 5 月。完整作者来自 Crossref，共同一作标记沿用简历。 [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1016/j.oceaneng.2026.125143?select=title,publication_date) · [Crossref](https://api.crossref.org/works/10.1016/j.oceaneng.2026.125143) | [论文 Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S0029801826009777-gr1_lrg.jpg)，展示相机跟踪、深度估计和介质感知的 3D Gaussian 建图。 |
 | DCDI | 2024-09-15，[arXiv 首版](https://arxiv.org/abs/2409.09754)。2025 年会刊信息来自论文 PDF 和 [DOI](https://doi.org/10.1109/TCI.2025.3544019)。 | [Kailun Yang 主页仓库的 DCDI 框架原图](https://github.com/elnino9ykl/elnino9ykl.github.io/blob/main/images/tci2025_xiaolongqi.jpg)。 |
 

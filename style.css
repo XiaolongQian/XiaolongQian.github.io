@@ -80,7 +80,7 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
   border-top: 1px solid var(--rule); margin-top: 2.1rem;
   padding: .9rem 0 1.8rem; color: var(--muted); font-size: .8125rem;
 }
-.visitor-stats { margin-top: .3rem; }
+.visitor-stats, .site-updated { margin-top: .3rem; }
 .visit-counter { display: none; white-space: nowrap; }
 .visit-counter + .visit-counter::before { content: ' · '; }
 @media (max-width: 520px) {
