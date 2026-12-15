@@ -110,7 +110,7 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
   .page { width: calc(100% - 36px); padding-top: 1.55rem; }
   .intro {
     grid-template-columns: minmax(0,1fr) 120px;
-    grid-template-areas: 'name portrait' 'lead lead' 'research research' 'availability availability' 'contacts contacts';
+    grid-template-areas: 'name portrait' 'lead lead' 'research research' 'interests interests' 'availability availability' 'contacts contacts';
     gap: .6rem 1rem; padding-inline: 0; padding-bottom: 1.8rem;
   }
   .intro .bio-text { display: contents; }
@@ -120,9 +120,10 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
   .intro .bio-lead { grid-area: lead; margin: 0; }
   .intro .bio-text p + p { margin: 0; }
   .intro .bio-research { grid-area: research; }
+  .intro .bio-interests { grid-area: interests; }
   .intro .bio-availability { grid-area: availability; }
   .intro nav { grid-area: contacts; }
-  .intro .bio-links { margin-top: .15rem; }
+  .intro .bio-links { margin-top: .15rem; column-gap: .7rem; }
   .paper { grid-template-columns: 1fr; padding-inline: 0; gap: .72rem; }
   .paper-body { grid-column: 1; }
   .paper-media { width: 100%; }
